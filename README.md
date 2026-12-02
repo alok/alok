@@ -1,4 +1,4 @@
-Math + AI 🙂
+If you're a smooth operator, you may infinitely differentiate yourself.
 
 
 <!--
